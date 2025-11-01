@@ -1,0 +1,83 @@
+body {
+margin: 0 auto; }
+
+/*ヘッダー*/
+.header_red {
+background-color: #f00;
+width: 400px;
+height: 100px;
+position: relative;
+display: flex;
+justify-content: flex-end;
+align-items: center;
+}
+
+.header_white {
+    background-color: white;
+    width: 160px;
+    height: 60px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.violets{
+    display: flex;
+    justify-content: end;
+}
+
+.violet-box {
+    background-color: #6729a0;
+    width: 40px;
+    height: 40px;
+    margin: 0 5px;
+}
+
+/*メイン*/
+.main {
+    display: flex;
+}
+
+.green {
+background-color: #0a5;
+width: 150px;
+height: 250px;
+}
+
+.right_blue {
+background-color: #2563eb;
+width: 250px;
+height: 250px;
+position: relative;
+}
+
+.oranges {
+display: flex;
+flex-direction: column;
+align-items: center;
+margin: 40px 0;
+justify-content: center;
+}
+
+.orange-wrap {
+background-color: white;
+padding: 5px;
+box-sizing:border-box;
+margin: 5px 0;
+}
+
+.orange-box {
+background-color: #ff863f;
+width: 140px;
+height: 40px;
+}
+
+/*フッダー*/
+.yellow {
+background-color: #fd0;
+width: 400px;
+height: 100px;
+}
